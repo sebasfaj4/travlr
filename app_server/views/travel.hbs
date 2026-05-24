@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{title}}</title>
+</head>
+<body>
+
+<h1>{{title}}</h1>
+
+{{#each trips}}
+<div>
+    <h2>{{name}}</h2>
+
+    <p><strong>Length:</strong> {{length}}</p>
+
+    <p><strong>Resort:</strong> {{resort}}</p>
+
+    <p><strong>Price:</strong> ${{perPerson}}</p>
+
+    <p>{{description}}</p>
+
+    <hr>
+</div>
+{{/each}}
+
+</body>
+</html>
