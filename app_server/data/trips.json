@@ -3,7 +3,7 @@
     "code": "GALR210214",
     "name": "Gale Reef",
     "length": "4 nights / 5 days",
-    "start": "2023-02-14T08:00:00Z",
+    "start": "2024-02-14T08:00:00Z",
     "resort": "Emerald Bay, 3 stars",
     "perPerson": "799.00",
     "image": "reef1.jpg",
@@ -11,22 +11,52 @@
   },
   {
     "code": "DAWR210315",
-    "name": "Dawson’s Reef",
+    "name": "Dawson's Reef",
     "length": "4 nights / 5 days",
-    "start": "2023-03-15T08:00:00Z",
+    "start": "2024-03-15T08:00:00Z",
     "resort": "Blue Lagoon, 4 stars",
     "perPerson": "1199.00",
     "image": "reef2.jpg",
-    "description": "Dawson’s Reef offers a beautiful tropical escape with clear water, comfortable rooms, and activities for families and couples."
+    "description": "Dawson's Reef offers a beautiful tropical escape with clear water, comfortable rooms, and activities for families and couples."
   },
   {
     "code": "CLAR210621",
-    "name": "Claire’s Reef",
+    "name": "Claire's Reef",
     "length": "4 nights / 5 days",
-    "start": "2023-06-21T08:00:00Z",
+    "start": "2024-06-21T08:00:00Z",
     "resort": "Coral Sands, 5 stars",
     "perPerson": "1999.00",
     "image": "reef3.jpg",
-    "description": "Claire’s Reef is a premium travel package with luxury resort amenities, ocean adventures, and high-end dining."
+    "description": "Claire's Reef is a premium travel package with luxury resort amenities, ocean adventures, and high-end dining."
+  },
+  {
+    "code": "BALI210710",
+    "name": "Bali Bliss",
+    "length": "6 nights / 7 days",
+    "start": "2024-07-10T08:00:00Z",
+    "resort": "Ubud Retreat, 5 stars",
+    "perPerson": "2499.00",
+    "image": "dive-site.png",
+    "description": "Experience the cultural heart of Bali with lush rice terraces, traditional temples, world-class spa treatments, and vibrant nightlife."
+  },
+  {
+    "code": "MALD210820",
+    "name": "Maldives Escape",
+    "length": "7 nights / 8 days",
+    "start": "2024-08-20T08:00:00Z",
+    "resort": "Crystal Atoll, 5 stars",
+    "perPerson": "3499.00",
+    "image": "sea-sound.jpg",
+    "description": "Overwater bungalows, turquoise lagoons, and stunning marine life await in this ultimate Maldives luxury escape for couples and honeymooners."
+  },
+  {
+    "code": "COZM211005",
+    "name": "Cozumel Dive Adventure",
+    "length": "5 nights / 6 days",
+    "start": "2024-10-05T08:00:00Z",
+    "resort": "Caribbean Pearl, 4 stars",
+    "perPerson": "1499.00",
+    "image": "kayak.jpg",
+    "description": "Explore some of the world's best scuba diving in the crystal-clear waters of Cozumel, featuring vibrant coral reefs and tropical marine life."
   }
 ]
