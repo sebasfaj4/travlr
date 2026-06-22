@@ -1,0 +1,18 @@
+<nav class="navbar">
+  <span class="navbar-brand">Travlr Getaways Admin</span>
+
+  <ng-container *ngIf="authService.isLoggedIn(); else guestNav">
+    <a routerLink="/trips">Trips</a>
+    <a routerLink="/add-trip">Add Trip</a>
+    <span class="nav-user">{{ authService.getUserDetails()?.name }}</span>
+    <a href="#" (click)="$event.preventDefault(); logout()" class="nav-logout">Logout</a>
+  </ng-container>
+
+  <ng-template #guestNav>
+    <a routerLink="/login">Login</a>
+  </ng-template>
+</nav>
+
+<div class="container">
+  <router-outlet></router-outlet>
+</div>

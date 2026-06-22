@@ -1,0 +1,70 @@
+<h2 class="page-title">Edit Trip</h2>
+
+<div *ngIf="message" class="alert alert-danger">{{ message }}</div>
+
+<form [formGroup]="editForm" (ngSubmit)="onSubmit()" class="trip-form">
+
+  <input formControlName="_id" type="hidden" />
+
+  <div class="form-group">
+    <label>Trip Code *</label>
+    <input formControlName="code" type="text" class="form-control"
+      [class.is-invalid]="submitted && f['code'].errors" />
+    <div *ngIf="submitted && f['code'].errors" class="invalid-feedback">Trip code is required.</div>
+  </div>
+
+  <div class="form-group">
+    <label>Trip Name *</label>
+    <input formControlName="name" type="text" class="form-control"
+      [class.is-invalid]="submitted && f['name'].errors" />
+    <div *ngIf="submitted && f['name'].errors" class="invalid-feedback">Trip name is required.</div>
+  </div>
+
+  <div class="form-group">
+    <label>Length *</label>
+    <input formControlName="length" type="text" class="form-control"
+      [class.is-invalid]="submitted && f['length'].errors" />
+    <div *ngIf="submitted && f['length'].errors" class="invalid-feedback">Length is required.</div>
+  </div>
+
+  <div class="form-group">
+    <label>Start Date *</label>
+    <input formControlName="start" type="date" class="form-control"
+      [class.is-invalid]="submitted && f['start'].errors" />
+    <div *ngIf="submitted && f['start'].errors" class="invalid-feedback">Start date is required.</div>
+  </div>
+
+  <div class="form-group">
+    <label>Resort *</label>
+    <input formControlName="resort" type="text" class="form-control"
+      [class.is-invalid]="submitted && f['resort'].errors" />
+    <div *ngIf="submitted && f['resort'].errors" class="invalid-feedback">Resort is required.</div>
+  </div>
+
+  <div class="form-group">
+    <label>Per Person Price *</label>
+    <input formControlName="perPerson" type="text" class="form-control"
+      [class.is-invalid]="submitted && f['perPerson'].errors" />
+    <div *ngIf="submitted && f['perPerson'].errors" class="invalid-feedback">Price is required.</div>
+  </div>
+
+  <div class="form-group">
+    <label>Image Filename *</label>
+    <input formControlName="image" type="text" class="form-control"
+      [class.is-invalid]="submitted && f['image'].errors" />
+    <div *ngIf="submitted && f['image'].errors" class="invalid-feedback">Image filename is required.</div>
+  </div>
+
+  <div class="form-group">
+    <label>Description *</label>
+    <textarea formControlName="description" rows="4" class="form-control"
+      [class.is-invalid]="submitted && f['description'].errors"></textarea>
+    <div *ngIf="submitted && f['description'].errors" class="invalid-feedback">Description is required.</div>
+  </div>
+
+  <div class="form-actions">
+    <button type="submit" class="btn btn-primary">Update Trip</button>
+    <button type="button" class="btn btn-secondary" routerLink="/trips">Cancel</button>
+  </div>
+
+</form>

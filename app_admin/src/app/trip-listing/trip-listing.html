@@ -1,0 +1,16 @@
+<h2 class="page-title">Trip Management</h2>
+
+<div *ngIf="message" class="alert">{{ message }}</div>
+
+<div *ngIf="trips.length === 0 && !message" class="no-trips">
+  No trips found. Add one to get started.
+</div>
+
+<div class="trip-grid">
+  <app-trip-card
+    *ngFor="let trip of trips"
+    [trip]="trip"
+    [isLoggedIn]="authService.isLoggedIn()"
+    (deleteTrip)="deleteTrip($event)">
+  </app-trip-card>
+</div>

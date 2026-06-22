@@ -1,0 +1,15 @@
+<div class="card">
+  <img [src]="'http://localhost:3000/images/' + trip.image" [alt]="trip.name" class="card-img" />
+  <div class="card-body">
+    <h3 class="card-title">{{ trip.name }}</h3>
+    <p class="card-code">Code: {{ trip.code }}</p>
+    <p class="card-resort">{{ trip.resort }}</p>
+    <p class="card-length">{{ trip.length }}</p>
+    <p class="card-price"><strong>${{ trip.perPerson }}</strong> per person</p>
+    <p class="card-desc">{{ trip.description }}</p>
+    <div *ngIf="isLoggedIn" class="card-actions">
+      <button class="btn btn-edit" (click)="editTrip(trip)">Edit Trip</button>
+      <button class="btn btn-delete" (click)="onDelete(trip.code)">Delete</button>
+    </div>
+  </div>
+</div>
