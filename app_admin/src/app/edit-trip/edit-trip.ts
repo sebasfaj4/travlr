@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectorRef } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormBuilder, FormGroup, Validators, ReactiveFormsModule } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
@@ -20,7 +20,8 @@ export class EditTrip implements OnInit {
   constructor(
     private fb: FormBuilder,
     private tripDataService: TripDataService,
-    private router: Router
+    private router: Router,
+    private cdr: ChangeDetectorRef
   ) {}
 
   ngOnInit(): void {
@@ -43,13 +44,16 @@ export class EditTrip implements OnInit {
         next: (trip: Trip) => {
           const startDate = trip.start ? new Date(trip.start).toISOString().split('T')[0] : '';
           this.editForm.patchValue({ ...trip, start: startDate });
+          this.cdr.detectChanges();
         },
         error: (err) => {
           this.message = 'Error loading trip: ' + err.message;
+          this.cdr.detectChanges();
         }
       });
     } else {
       this.message = 'No trip selected. Please go back and choose a trip to edit.';
+      this.cdr.detectChanges();
     }
   }
 
@@ -66,6 +70,7 @@ export class EditTrip implements OnInit {
       },
       error: (err) => {
         this.message = 'Error updating trip: ' + err.message;
+        this.cdr.detectChanges();
       }
     });
   }

@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectorRef } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormBuilder, FormGroup, Validators, ReactiveFormsModule } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
@@ -18,7 +18,8 @@ export class AddTrip implements OnInit {
   constructor(
     private fb: FormBuilder,
     private tripDataService: TripDataService,
-    private router: Router
+    private router: Router,
+    private cdr: ChangeDetectorRef
   ) {}
 
   ngOnInit(): void {
@@ -47,6 +48,7 @@ export class AddTrip implements OnInit {
       },
       error: (err) => {
         this.message = 'Error adding trip: ' + err.message;
+        this.cdr.detectChanges();
       }
     });
   }

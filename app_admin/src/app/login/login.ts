@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectorRef } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { Router } from '@angular/router';
@@ -16,7 +16,8 @@ export class Login {
 
   constructor(
     private authService: AuthenticationService,
-    private router: Router
+    private router: Router,
+    private cdr: ChangeDetectorRef
   ) {}
 
   onSubmit(): void {
@@ -30,6 +31,7 @@ export class Login {
         },
         error: () => {
           this.message = 'Login failed. Please check your email and password.';
+          this.cdr.detectChanges();
         }
       });
   }
