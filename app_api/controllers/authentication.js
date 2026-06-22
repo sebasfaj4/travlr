@@ -18,7 +18,10 @@ const register = async (req, res) => {
         const token = user.generateJwt();
         return res.status(200).json({ token });
     } catch (err) {
-        return res.status(400).json(err);
+        if (err.code === 11000) {
+            return res.status(400).json({ message: 'Email address is already registered.' });
+        }
+        return res.status(400).json({ message: err.message });
     }
 };
 
